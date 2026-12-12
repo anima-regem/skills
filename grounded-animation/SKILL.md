@@ -15,6 +15,8 @@ For environmental effects, identify what causes the effect, where and when it ac
 
 Check the project first, then search for models, rigs, props, environments, motion clips, and editable simulation setups that fit the task. Verify usage terms, then download, import, and adapt suitable material before building from scratch. For people, start with a skinned humanoid with the required body and face controls. Add a ragdoll or muscle model when the behavior calls for it. See [asset sourcing and import](references/asset-sourcing.md) for models and clips, and [physics engines](references/physics-engines.md) for reusable effects.
 
+For a rigged character, check joint placement, local animation tracks and skin weights separately. See [how a skeleton moves a character](references/character-skinning.md) when transferring motion, binding a mesh or diagnosing stiff fingers, twisting limbs or drifting contacts.
+
 ## Choose how motion is driven
 
 - **Animate** deliberate performance, staging, and beats that must land on cue. Block the main poses and timing first. For characters, check silhouette, joint deformation, gaze, and any needed face controls. Label primitive stand-ins as blocking.
