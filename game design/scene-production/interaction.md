@@ -37,3 +37,11 @@ The animation tells the player what occurred. Let the authoritative game state a
 Pick a benefit the player can perceive. Let the companion clear a route, steady a load or wait for an answer. Give the actor a path with their own clearance, a work spot outside the player’s lane and a fallback if the path closes. Reserve narrow spaces, release them on failure, and let story progress resume when the pair reunites.
 
 Try approaching backwards, pausing on the threshold, repeatedly reversing, leaving mid-line and returning after a reload. Record every obstruction, duplicated hint and moment when the companion completes the player’s decision for them. Ask which action made the relationship visible.
+
+### Test the cut at two reading speeds
+
+Play the same route twice. Advance every subtitle as soon as allowed, then repeat with a pause longer than the companion's entire action on the preceding line. Log the last subtitle dismissal, first unobstructed camera frame, motion start, arrival and next accepted input. Review the intervening frames at normal speed. A correct arrival time can hide an action that happened entirely behind a dialogue close-up.
+
+In the ferry prototype the potter takes 3.65 seconds to board. If he starts when Ketu first helps him, the next two close-ups can hide the whole crossing. Starting when the last line closes gives the player the full walk. Keep cast-off unavailable until he reaches the deck. Try an early input.
+
+When adjusting a reach, change the standing point for that action alone. Recheck the next walk past the same person. In the ferry lesson the route to the pier stalled after we moved conversational stances closer for a later farewell. Restoring the original conversation offsets let Dhruva reach the pier again. Check the visible hand against the cloth in addition to running the [wrist trace](../../grounded-animation/references/asset-sourcing.md). A solver can reach a misplaced target exactly.
