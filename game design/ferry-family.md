@@ -10,6 +10,17 @@ The UE 5.5.4 lesson gives the player two men who work on the same boat. How much
 
 **Method.** Import the three Family FBXs into a fresh Blender 4.3.2 scene each, animations off. Use world coordinates before actor scaling. Select triangles assigned to Costume, including accessories. Project X/Z for front and Y/Z for side. On a 1,000 by 1,950 pixel canvas, use 1,000 pixels per metre, origin at (500, 1910), up negative. Round vertices to the nearest pixel and fill triangles into binary masks. Divide shared pixels by the union. Front gives 390,230 / 391,573 and side gives 242,187 / 253,708. The source FBX SHA-256 prefixes are 877d944496c4 for Dhruva, 5df864781775 for Ketu and 2d3d997e34fd for Ila. The figure uses project costume geometry only.
 
+## Second fitting in the six-scene Unreal build
+
+Dhruva now wears a fold across both shoulders and Ketu ties his cloth at the waist. Repeating the projection above on the new FBXs (SHA-256 prefixes `5887f55fa236` and `a91baed6e20e`, respectively) gave these [mask comparisons](scene-production/cast.md#compare-the-costumes-in-isolation).
+
+| Costume view | Lesson | Six-scene build |
+| --- | ---: | ---: |
+| Front | 99.66% | 325,138 / 431,078 = 75.42% |
+| Side | 95.46% | 228,511 / 255,538 = 89.42% |
+
+The side outlines still share most of their area. Try the side view first in a silent recognition test. Include a third worker in similar clothes and record false recognitions. The face and hair also changed in the build, so keep those out of the costume-only trial.
+
 ## Three people at the same crossing
 
 **Design proposals.** Keep one household repair visible across garments, a narrow doubled edge finished by hand. Let Ketu echo it in the bell binding. The ferry, the repair custom and these clothing choices belong to the fiction. The [Maheshwar survey](sources/cast.md#from-reference-to-readable-form) suggests a plain field woven with two thread colours for an Ila material study. A weaver could show us how it falls when wet. The community, period, fibre, fastening and suitability for work need their own evidence.

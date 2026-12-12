@@ -26,6 +26,12 @@ When two people share a uniform, home or body rig, design them together. Pick th
 
 **Handoff.** Circle what must survive export. Identify where the rig can be shared and where proportions require new weights or corrective shapes. Try the hardest seated and reaching poses with rough cloth, then check the smallest on-screen version. Send a lost facial cue to the sculpt or rig artist and a snagging hem to costume and animation together. [Model and deformation checks](characters.md)
 
+## Compare the costumes in isolation
+
+Fix the pose, floor origin, scale and orthographic camera across both actors and revisions. Render the same material groups in white against black. Hide skin and hair. Leave a margin and turn off antialiasing. Save single-channel PNGs. Keep the same framing even when one costume is much smaller.
+
+With Python and Pillow, run `python costume_overlap.py first.png second.png` from this folder for each view. The [checker](costume_overlap.py) reports shared pixels divided by all occupied pixels. Compare front and side separately. If an unexpected difference appears, overlay the masks and check alignment first. A shifted actor can produce the same score as a changed costume. Return to the gameplay camera for the recognition test. [Ferry measurements](../ferry-family.md)
+
 ## Can a viewer follow the person?
 
 **Proposed review.** Test recognition, role and meaning separately. A viewer might know exactly who returned and still misunderstand what that person decided. Use fresh viewers for comparisons when possible. Keep their first answer and the cue they mention before showing any explanation.
