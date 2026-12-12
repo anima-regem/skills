@@ -43,7 +43,7 @@ def schema_errors(value, schema, path="$"):
 
 
 def first_sentence(text):
-    return re.split(r"(?<=[.!?:;])\s|\n", text.strip(), maxsplit=1)[0]
+    return re.split(r"(?<=[.!?])\s|\n", text.strip(), maxsplit=1)[0]
 
 
 def rule_errors(v):

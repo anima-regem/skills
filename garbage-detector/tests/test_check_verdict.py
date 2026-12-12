@@ -60,6 +60,10 @@ class Verdicts(unittest.TestCase):
         v.update(verdict="sound", fixable_issues=[], message="This change is unsound.")
         self.assertIn("message must say 'sound' in its first sentence", cv.check(v))
 
+    def test_verdict_after_semicolon_counts(self):
+        self.garbage["message"] = "I checked the report closely; it is garbage because it only hits /health."
+        self.assertEqual(cv.check(self.garbage), [])
+
     def test_schema_rejects_unknown_category_and_fields(self):
         self.garbage["fatal_flaws"][0]["category"] = "ugly"
         self.garbage["mood"] = "angry"
