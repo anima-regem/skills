@@ -1,0 +1,6 @@
+interface:
+  display_name: "The Garbage Detector"
+  short_description: "Recognize garbage and say so plainly, with evidence"
+  default_prompt: "Use $garbage-detector to judge whether this work does its job, and tell me plainly if it is garbage."
+policy:
+  allow_implicit_invocation: true

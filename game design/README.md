@@ -6,7 +6,7 @@ A research library for third-person games. Start with one playable exchange betw
 
 **For a cast with a shared background**, use [Designing a distinct cast](scene-production/cast.md), the [ferry family comparison](ferry-family.md) and the [character design research](sources/cast.md).
 
-**For a research review**, open the [paper index](sources/README.md) or the [32 linked studio, technical and research references](sources/studios.md). Each entry names the source, locates the evidence and proposes an application with limits. Public conference summaries are labelled. The PDFs keep their own licenses.
+**For a research review**, open the [paper index](sources/README.md) or the [33 linked studio, technical and research references](sources/studios.md). Each entry names the source, locates the evidence and proposes an application with limits. Public conference summaries are labelled. The PDFs keep their own licenses.
 
 **For a worked example**, see [The Last Crossing](last-crossing.md). Its project observations come from an earlier prototype. The proposed changes and player tests are open.
 

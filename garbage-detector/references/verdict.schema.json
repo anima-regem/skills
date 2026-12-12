@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/anima-regem/skills/garbage-detector/references/verdict.schema.json",
+  "title": "Garbage verdict",
+  "description": "One judgment of whether a piece of work does the job it exists for. scripts/check_verdict.py enforces this schema plus the rules that tie the verdict to its evidence.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["target", "purpose", "verdict", "fatal_flaws", "fixable_issues", "keep", "way_forward", "message"],
+  "properties": {
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "description"],
+      "properties": {
+        "source": {
+          "description": "Who produced the work: you, another agent, or the user.",
+          "enum": ["own_output", "agent_output", "user_proposal"]
+        },
+        "description": {
+          "description": "What was judged, specific enough to find it: a file, PR, plan section or message.",
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "purpose": {
+      "description": "The job the work exists for, taken from the request rather than from the work itself.",
+      "type": "string",
+      "minLength": 1
+    },
+    "verdict": {
+      "description": "garbage: fails its purpose and patching will not fix it. flawed: fixable in place. sound: does its job.",
+      "enum": ["garbage", "flawed", "sound"]
+    },
+    "fatal_flaws": {
+      "description": "Flaws that decide a garbage verdict. Empty unless the verdict is garbage.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["category", "claim", "evidence"],
+        "properties": {
+          "category": {
+            "enum": [
+              "wrong_problem",
+              "false_foundation",
+              "fake_evidence",
+              "hidden_failure",
+              "cost_without_payoff",
+              "already_solved_worse",
+              "unusable_result"
+            ]
+          },
+          "claim": {
+            "description": "What is wrong, in one sentence.",
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "description": "How someone else can check it in under a minute: a quote, command and output, line reference or reproduction.",
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "fixable_issues": {
+      "description": "Local problems with their fixes. Required for a flawed verdict.",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "keep": {
+      "description": "Parts worth carrying into a fix or restart.",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "way_forward": {
+      "description": "The route that would work: rebuild on X, fix Y, or ship as is. Required for garbage and flawed verdicts.",
+      "type": "string"
+    },
+    "message": {
+      "description": "What gets said to the author. Its first sentence names the verdict.",
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

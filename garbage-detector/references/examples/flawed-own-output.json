@@ -1,0 +1,13 @@
+{
+  "target": {
+    "source": "own_output",
+    "description": "Pagination change in api/orders.py"
+  },
+  "purpose": "Return orders in pages of 50 with a working next cursor.",
+  "verdict": "flawed",
+  "fatal_flaws": [],
+  "fixable_issues": ["The last page returns a next cursor; return null when fewer than 50 rows come back."],
+  "keep": ["Cursor encoding and the query change"],
+  "way_forward": "Fix the last-page cursor and add a test for an exact multiple of 50.",
+  "message": "My pagination change is flawed: the last page still returns a next cursor. Fixing that and adding a test for exactly 100 orders."
+}
