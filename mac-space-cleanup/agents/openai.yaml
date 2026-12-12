@@ -1,0 +1,7 @@
+interface:
+  display_name: "Mac Space Cleanup"
+  short_description: "Reclaim disk space while protecting active work"
+  default_prompt: "Use $mac-space-cleanup to find and clear old, unused caches on my Mac and verify how much space was recovered."
+
+policy:
+  allow_implicit_invocation: true
