@@ -77,7 +77,7 @@ def main(argv):
     for name in argv:
         try:
             data = json.loads(Path(name).read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError) as exc:
+        except (OSError, ValueError) as exc:
             print(f"{name}: cannot read: {exc}", file=sys.stderr)
             return 2
         errors = check(data, schema)

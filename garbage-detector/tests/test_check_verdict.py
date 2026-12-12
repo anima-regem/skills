@@ -79,8 +79,11 @@ class Verdicts(unittest.TestCase):
             with redirect_stdout(io.StringIO()):
                 self.assertEqual(cv.main([str(EXAMPLES / "garbage-agent-benchmark.json")]), 0)
                 self.assertEqual(cv.main([str(bad_path)]), 1)
+            binary = Path(tmp) / "binary.json"
+            binary.write_bytes(b"\xff\xfe{")
             with redirect_stderr(io.StringIO()):
                 self.assertEqual(cv.main([str(Path(tmp) / "missing.json")]), 2)
+                self.assertEqual(cv.main([str(binary)]), 2)
 
 
 if __name__ == "__main__":
