@@ -18,7 +18,7 @@ Check the project first, then search for models, rigs, props, environments, moti
 ## Choose how motion is driven
 
 - **Animate** deliberate performance, staging, and beats that must land on cue. Block the main poses and timing first. For characters, check silhouette, joint deformation, gaze, and any needed face controls. Label primitive stand-ins as blocking.
-- **Constrain** relationships that need to hold for part of the motion, such as a planted foot, a hand on a handle, or an object resting on a moving support. Check the relationship relative to the contact surface.
+- **Constrain** relationships that need to hold for part of the motion, such as a planted foot, a hand on a handle, or an object resting on a moving support. Check the relationship relative to the contact surface. For a moving grip, [measure the hold interval](references/asset-sourcing.md#check-a-moving-grip) and inspect the reach and release separately.
 - **Simulate** motion that depends on forces, collisions, or materials interacting. Start with the project's existing tools. See [physics engines](references/physics-engines.md) when a solver is needed.
 - **Combine** these methods by giving each moving part a primary driver at each beat. At a release into simulation, match the outgoing pose and linear and angular velocity so the body continues naturally.
 
