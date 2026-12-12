@@ -55,6 +55,11 @@ class Verdicts(unittest.TestCase):
         self.garbage["message"] = "Nice work overall. Sadly it is garbage because it only hits /health."
         self.assertIn("message must say 'garbage' in its first sentence", cv.check(self.garbage))
 
+    def test_message_must_not_contradict_verdict(self):
+        v = copy.deepcopy(self.flawed)
+        v.update(verdict="sound", fixable_issues=[], message="This change is unsound.")
+        self.assertIn("message must say 'sound' in its first sentence", cv.check(v))
+
     def test_schema_rejects_unknown_category_and_fields(self):
         self.garbage["fatal_flaws"][0]["category"] = "ugly"
         self.garbage["mood"] = "angry"
