@@ -4,6 +4,7 @@ Reusable skills for focused, practical work.
 
 | Skill | Purpose |
 | --- | --- |
+| [Scene Production](game%20design/scene-production/SKILL.md) | Research, design and evaluate a playable 3D exchange. [Game design library](game%20design/README.md) · [The Last Crossing](game%20design/last-crossing.md) |
 | [The Lazy Architect](lazy-architect/SKILL.md) | Find the closest working foundation, adapt it, and test the part that matters. |
 | [Mac Space Cleanup](mac-space-cleanup/SKILL.md) | Review local storage, reclaim old caches after checking active work, and measure the change in free space. |
 | [The Glazing Perfectionist](glazing-perfectionist/SKILL.md) | Build on existing components and Unslop UI Design to give a product a tailored type system and a recognizable visual signature. |
