@@ -15,10 +15,12 @@ For environmental effects, identify what causes the effect, where and when it ac
 
 Check the project first, then search for models, rigs, props, environments, motion clips, and editable simulation setups that fit the task. Verify usage terms, then download, import, and adapt suitable material before building from scratch. For people, start with a skinned humanoid with the required body and face controls. Add a ragdoll or muscle model when the behavior calls for it. See [asset sourcing and import](references/asset-sourcing.md) for models and clips, and [physics engines](references/physics-engines.md) for reusable effects.
 
+For a rigged character, check joint placement, local animation tracks and skin weights separately. See [how a skeleton moves a character](references/character-skinning.md) when transferring motion, binding a mesh or diagnosing stiff fingers, twisting limbs or drifting contacts.
+
 ## Choose how motion is driven
 
 - **Animate** deliberate performance, staging, and beats that must land on cue. Block the main poses and timing first. For characters, check silhouette, joint deformation, gaze, and any needed face controls. Label primitive stand-ins as blocking.
-- **Constrain** relationships that need to hold for part of the motion, such as a planted foot, a hand on a handle, or an object resting on a moving support. Check the relationship relative to the contact surface.
+- **Constrain** relationships that need to hold for part of the motion, such as a planted foot, a hand on a handle, or an object resting on a moving support. Check the relationship relative to the contact surface. For a moving grip, [measure the hold interval](references/asset-sourcing.md#check-a-moving-grip) and inspect the reach and release separately.
 - **Simulate** motion that depends on forces, collisions, or materials interacting. Start with the project's existing tools. See [physics engines](references/physics-engines.md) when a solver is needed.
 - **Combine** these methods by giving each moving part a primary driver at each beat. At a release into simulation, match the outgoing pose and linear and angular velocity so the body continues naturally.
 
