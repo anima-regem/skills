@@ -1,0 +1,19 @@
+{
+  "target": {
+    "source": "agent_output",
+    "description": "Load-test report from the performance subagent"
+  },
+  "purpose": "Show p95 latency for all 40 public endpoints under production-like payloads.",
+  "verdict": "garbage",
+  "fatal_flaws": [
+    {
+      "category": "fake_evidence",
+      "claim": "The script measures only the health check, not the 40 endpoints.",
+      "evidence": "loadtest.py line 12: for _ in range(40): get('/health')"
+    }
+  ],
+  "fixable_issues": [],
+  "keep": ["The p95 calculation and the report table layout"],
+  "way_forward": "Rerun against the endpoint list in openapi.yaml with recorded production payloads, then regenerate the table.",
+  "message": "This report is garbage: it load-tests /health 40 times and none of the 40 endpoints. Rerun it against the endpoint list in openapi.yaml with real payloads; the p95 code and table can stay."
+}
