@@ -45,3 +45,9 @@ Play the same route twice. Advance every subtitle as soon as allowed, then repea
 In the ferry prototype the potter takes 3.65 seconds to board. If he starts when Ketu first helps him, the next two close-ups can hide the whole crossing. Starting when the last line closes gives the player the full walk. Keep cast-off unavailable until he reaches the deck. Try an early input.
 
 When adjusting a reach, change the standing point for that action alone. Recheck the next walk past the same person. In the ferry lesson the route to the pier stalled after we moved conversational stances closer for a later farewell. Restoring the original conversation offsets let Dhruva reach the pier again. Check the visible hand against the cloth in addition to running the [wrist trace](../../grounded-animation/references/asset-sourcing.md). A solver can reach a misplaced target exactly.
+
+### Check the view through the turn
+
+After a prop interaction, watch the speaker turn toward the listener. Check the first frame, the middle of the turn and the settled pose. Hold the subtitle for five seconds, then check the reverse shot. Repeat from another approach with ordinary controls.
+
+In the ferry lesson a bell post covered Dhruva on replay. Both camera candidates rotated with him. A sightline starting inside his own collision capsule also reported a hit. Trace from the face to the lens, excluding the speaker’s capsule. If both angles cross scenery, try a camera position fixed relative to the prop for the entire line. Keeping the lens on the bank side of the posts left his face visible through the turn and the five-second hold. Check the image as well as the trace because a ray through the nose can miss an obstruction over one eye.
