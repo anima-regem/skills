@@ -8,12 +8,14 @@ from PIL import Image, ImageChops
 
 def read_mask(path):
     with Image.open(path) as source:
-        if source.mode not in ("1", "L"):
+        if source.mode not in ("1", "L", "I;16", "I"):
             raise ValueError(f"{path} must be a monochrome or grayscale mask")
+        # Check full precision before converting, since L clips every value above 255.
+        white = 65535 if source.mode in ("I;16", "I") else 255
+        colors = source.convert("I").getcolors(2)
+        if not colors or {value for _, value in colors} != {0, white}:
+            raise ValueError(f"{path} needs a white costume on black with no gray pixels")
         mask = source.convert("L")
-    histogram = mask.histogram()
-    if sum(histogram[1:255]) or not histogram[255]:
-        raise ValueError(f"{path} needs a white costume on black with no gray pixels")
     x0, y0, x1, y1 = mask.getbbox()
     if x0 == 0 or y0 == 0 or x1 == mask.width or y1 == mask.height:
         raise ValueError(f"{path} touches the frame. Check for clipping or inverted colors")
