@@ -51,6 +51,6 @@ For reviews, handoffs between agents, or any case where the verdict is consumed 
 python3 scripts/check_verdict.py verdict.json
 ```
 
-Worked [examples](references/examples/) show a garbage and a flawed verdict. The checker enforces the parts that keep a verdict honest: a `garbage` verdict must name at least one fatal flaw with checkable evidence and a way forward; a `sound` verdict cannot carry fatal flaws; the message must lead with the verdict. In a conversation, the same fields become one short paragraph.
+Worked [examples](references/examples/) show a garbage and a flawed verdict. The checker enforces the parts that keep a verdict honest: a `garbage` verdict must name at least one fatal flaw with checkable evidence and a way forward; a `sound` verdict cannot carry fatal flaws; the message's first verdict word, in its first sentence, must be the verdict and not negated. In a conversation, the same fields become one short paragraph.
 
 Before finishing any review, answer: **Does it do the job it exists for? Can I show why not in under a minute? Did I say so in the first sentence?**
