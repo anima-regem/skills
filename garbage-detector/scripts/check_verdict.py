@@ -42,6 +42,15 @@ def schema_errors(value, schema, path="$"):
     return errors
 
 
+STATED_VERDICT = re.compile(r"(\bnot\s+|n't\s+)?\b(garbage|flawed|sound)\b")
+
+
+def stated_verdict(message):
+    """The first verdict word in the message's first sentence, unless it is negated."""
+    match = STATED_VERDICT.search(first_sentence(message).lower())
+    return match.group(2) if match and not match.group(1) else None
+
+
 def first_sentence(text):
     return re.split(r"(?<=[.!?])\s|\n", text.strip(), maxsplit=1)[0]
 
@@ -58,8 +67,8 @@ def rule_errors(v):
         errors.append("flawed verdict needs at least one fixable issue")
     if verdict in ("garbage", "flawed") and not v["way_forward"].strip():
         errors.append(f"{verdict} verdict needs a way forward")
-    if not re.search(rf"\b{verdict}\b", first_sentence(v["message"]).lower()):
-        errors.append(f"message must say '{verdict}' in its first sentence")
+    if stated_verdict(v["message"]) != verdict:
+        errors.append(f"message must lead with '{verdict}' as its first verdict word")
     return errors
 
 

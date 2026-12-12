@@ -53,12 +53,18 @@ class Verdicts(unittest.TestCase):
 
     def test_message_leads_with_verdict(self):
         self.garbage["message"] = "Nice work overall. Sadly it is garbage because it only hits /health."
-        self.assertIn("message must say 'garbage' in its first sentence", cv.check(self.garbage))
+        self.assertIn("message must lead with 'garbage' as its first verdict word", cv.check(self.garbage))
 
     def test_message_must_not_contradict_verdict(self):
         v = copy.deepcopy(self.flawed)
         v.update(verdict="sound", fixable_issues=[], message="This change is unsound.")
-        self.assertIn("message must say 'sound' in its first sentence", cv.check(v))
+        self.assertIn("message must lead with 'sound' as its first verdict word", cv.check(v))
+
+    def test_first_verdict_word_decides(self):
+        for message in ("This is flawed: it is not garbage.", "This is not garbage.", "This isn't garbage."):
+            with self.subTest(message):
+                self.garbage["message"] = message
+                self.assertIn("message must lead with 'garbage' as its first verdict word", cv.check(self.garbage))
 
     def test_verdict_after_semicolon_counts(self):
         self.garbage["message"] = "I checked the report closely; it is garbage because it only hits /health."
