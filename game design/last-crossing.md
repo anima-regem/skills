@@ -25,6 +25,8 @@ Ask someone familiar with working river landings to walk through receiving a loa
 
 ### Give each person a different concern
 
+The [ferry family comparison](ferry-family.md) measures how much of the current wardrobe is shared and proposes a different way for each person to dress for work.
+
 | Character | What they want in the lesson | Action to block | Test |
 | --- | --- | --- | --- |
 | Ketu | Recognition as someone ready to run the upstream boat | He checks the new binding, lets go and searches his father’s face for a response. | With the line muted, who seems responsible for the repair? |

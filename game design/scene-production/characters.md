@@ -1,5 +1,7 @@
 # From a person’s work to a game-ready character
 
+When characters share a base mesh, occupation or community, start with [cast design](cast.md) to decide what each person would choose to wear and which features must survive production.
+
 ## What teams report
 
 The *Mirage* team had cultural and language advisers create a working vocabulary and record pronunciations. Sucker Punch compared museum objects, books and films while confronting gaps in period architecture. Guerrilla’s writers start with desires, obstacles and what a character leaves unsaid. In *God of War Ragnarök*, fabric passed down from parents sits alongside the younger character’s own handiwork. [Maguid, Chiew, Lee and Orlady](../sources/studios.md#field-research-and-design)

@@ -1,5 +1,7 @@
 # Research papers
 
+See [cast research](cast.md) for studio and archive notes and [four additional papers](cast.md#four-studies-to-read-in-full) on recognition, expression and representation. The face matching paper uses CC BY 3.0. The following notes cover the original seven papers.
+
 Unmodified copies with descriptive filenames. Copyright remains with the credited owners. Keep the attribution, publication details and license together, identify changes and observe separate third-party credits before extracting images, data or models. MDPI’s notices appear on PDF page 1 except for the survey on page 34. See PDF page 2 of the Delft copy for the ACM article’s CC BY grant and page 1 of Fraser et al. for its terms. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ## Outfit

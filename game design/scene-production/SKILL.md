@@ -9,7 +9,8 @@ Write one sentence completing “The player can ___ and understands ___ because 
 
 Open the one guide that addresses that uncertainty.
 
-- **Who is this person?** Use [character research and art](characters.md) for cultural references, silhouette, costume, scans, mesh, hair and skin.
+- **Do characters look alike?** Use [cast design](cast.md) for faces, family resemblance, cultural context, wardrobe and recognition tests.
+- **How do we build this person?** Use [character research and art](characters.md) for references, scans, mesh, hair, clothing and skin.
 - **Why does the performance feel wrong?** Use [performance](performance.md) for capture, rigging, motion selection, fingers, face, dialogue and shot continuity.
 - **Why is the action hard to read or control?** Use [interaction](interaction.md) for reach, props, timing, companion paths and interruption.
 - **Where should the player look or go?** Use [world](world.md) for site research, blockout, kit, light, vegetation and sound.
