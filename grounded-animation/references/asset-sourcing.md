@@ -1,5 +1,7 @@
 # Asset sourcing and import
 
+Do not fall back to assembling primitive boxes, spheres, and cuboids as a finished character or complex prop. Source a real asset that can clear the [quality gate](quality-gate.md), and when available assets do not exist or fail that bar, move on to [discovering creation tools and unconventional methods](quality-gate.md#discover-tools-and-break-convention).
+
 Choose for style, format, and what must move. A skinned mesh and skeleton give a human body deformable joints. A control rig gives the animator ways to pose them. Face controls drive expressions. A ragdoll adds bodies, colliders, and joint constraints for physics. A musculoskeletal model can estimate forces or drive specialized biomechanical motion. Check the capabilities individually.
 
 | Need | Sources to check |
