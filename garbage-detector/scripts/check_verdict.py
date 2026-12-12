@@ -58,7 +58,7 @@ def rule_errors(v):
         errors.append("flawed verdict needs at least one fixable issue")
     if verdict in ("garbage", "flawed") and not v["way_forward"].strip():
         errors.append(f"{verdict} verdict needs a way forward")
-    if verdict not in first_sentence(v["message"]).lower():
+    if not re.search(rf"\b{verdict}\b", first_sentence(v["message"]).lower()):
         errors.append(f"message must say '{verdict}' in its first sentence")
     return errors
 
